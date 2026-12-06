@@ -566,6 +566,48 @@ body[data-theme="dark"] .language-icon { color: var(--success); }
   .notebook-bottom { align-items: flex-start; flex-direction: column; }
   .text-button-muted { white-space: normal; }
 }
+@media (max-width: 560px) {
+  .site-header {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0 10px;
+    min-height: 0;
+    padding: 8px 0;
+  }
+  .brand { order: 1; }
+  .theme-toggle { order: 2; width: 44px; min-height: 44px; }
+  .primary-nav {
+    order: 3;
+    flex: 1 0 100%;
+    justify-content: space-between;
+    gap: 8px;
+    margin: 5px 0 0;
+  }
+  .primary-nav a { display: inline-flex; align-items: center; min-height: 44px; font-size: 12px; }
+  .icon-button { width: 44px; min-height: 44px; }
+  .site-frame :where(p, li, small, label, legend, button, input, textarea, a) { font-size: max(12px, 1em); }
+  .eyebrow, .unit-label, .lesson-time, .level-count span, .panel-count, .practice-meta,
+  .reading-source, .recording-status, .draft-status, .side-footnote, .save-line { font-size: 12px; }
+  .hero-proof { font-size: 12px; }
+  .scope-note, .lesson-outcome, .lesson-outcome-large, .level-heading > div:nth-child(2) > p:last-child,
+  .practice-callout p:last-child, .framework-row > div > p:last-child, .scene-strip p,
+  .panel-instruction, .language-card > p, .language-card .tip-line, .listening-note,
+  .writing-guide, .side-card > p:not(.eyebrow):not(.side-footnote), .answer-feedback { font-size: 14px; }
+  .filter-chip { min-height: 44px; font-size: 12px; }
+  .quiz-item legend, .listening-question legend, .practice-question legend { font-size: 14px; }
+  .answer-option { min-height: 44px; padding: 11px 13px; font-size: 14px; line-height: 1.4; }
+  .text-button, .listening-controls .text-button { min-height: 44px; font-size: 12px; }
+  .audio-button { width: 44px; height: 44px; min-height: 44px; }
+  .audio-button-large { min-height: 44px; font-size: 12px; }
+  .speak-card .button, .record-controls .button, .practice-result .button { min-height: 44px; font-size: 12px; }
+  .self-check label { min-height: 44px; align-items: center; font-size: 12px; }
+  .self-check input { width: 20px; height: 20px; }
+  .practice-callout .button { min-height: 44px; font-size: 12px; }
+  .review-badge small { font-size: 10px; }
+  .notebook-stats p { font-size: 11px; }
+  .notebook-lesson { min-height: 44px; font-size: 12px; }
+  .notebook-lesson small { font-size: 11px; }
+}
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
