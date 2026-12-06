@@ -1,0 +1,14 @@
+{
+  "name": "pace-english",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A standalone English learning course for practical CEFR A1–B1 communication.",
+  "engines": { "node": ">=22" },
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "check": "node scripts/audit.mjs",
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/serve.mjs"
+  }
+}
