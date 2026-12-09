@@ -22,16 +22,22 @@ const types = {
   ".css": "text/css; charset=utf-8",
   ".js": "text/javascript; charset=utf-8",
   ".svg": "image/svg+xml",
+  ".ttf": "font/ttf",
+  ".txt": "text/plain; charset=utf-8",
   ".md": "text/plain; charset=utf-8",
   ".json": "application/json; charset=utf-8"
 };
+
+export function contentTypeForPath(path) {
+  return types[extname(path).toLowerCase()] || "application/octet-stream";
+}
 
 const server = createServer((request, response) => {
   const path = resolvePublicPath(request.url || "/");
   if (!path) { response.writeHead(403).end("Forbidden"); return; }
   if (!existsSync(path) || !statSync(path).isFile()) { response.writeHead(404).end("Not found"); return; }
   response.writeHead(200, {
-    "content-type": types[extname(path).toLowerCase()] || "application/octet-stream",
+    "content-type": contentTypeForPath(path),
     "x-content-type-options": "nosniff",
     "cache-control": "no-store"
   });

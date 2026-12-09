@@ -1,8 +1,8 @@
 {
   "name": "pace-english",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
-  "description": "A standalone English learning course for practical CEFR A1–B1 communication.",
+  "description": "منهج الإنجليزية للصف الثالث الثانوي المصري 2026/2027 بشرح عربي وتدريب تفاعلي، مع مسار تأسيس مستقل A1–B1.",
   "engines": { "node": ">=22" },
   "type": "module",
   "scripts": {

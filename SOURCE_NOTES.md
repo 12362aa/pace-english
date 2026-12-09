@@ -1,22 +1,54 @@
-# Sources and scope
+# المصادر وحدود المحتوى
 
-## Authoritative framework
+## مرجع المسار الثانوي
 
-Pace English uses the Council of Europe's Common European Framework of Reference for Languages (CEFR) as a public framework for describing language proficiency and communication goals:
+المرجع الحاكم لخريطة المهارات هو **كتاب الطالب للغة الإنجليزية، لغة أجنبية أولى، للصف الثالث الثانوي المصري 2026/2027**، الذي وصل إليه تدقيق 8 ديسمبر 2026 من فهرس مكتبة الوزارة الإلكتروني الفعلي:
 
-- [CEFR overview — Council of Europe](https://www.coe.int/en/web/common-european-framework-reference-languages)
-- [Global scale — CEFR Table 1](https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale)
-- [Self-assessment grid — CEFR Table 2](https://www.coe.int/en/web/common-european-framework-reference-languages/table-2-cefr-3.3-common-reference-levels-self-assessment-grid)
-- [CEFR descriptors and 2020 Companion Volume](https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors)
+- [مكتبة الوزارة — الكتب الدراسية للثانوي العام](https://ellibrary.moe.gov.eg/Books/Books-sec/).
+- [كتاب الطالب الرسمي](https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/English_language_Sec3_tr1.pdf).
 
-The course practices listening, reading, spoken interaction and production, and writing across A1–B1. The Council of Europe describes these levels and skills; it does not approve Pace English, set its lesson order, or provide its texts and questions.
+الملف 286 صفحة و11,134,719 بايت. بصمة SHA256 للنسخة التي استعملت في المطابقة:
 
-## Scope boundary
+```text
+8a68efde80dfe38bcbf9fa29a0906104d726c446436bbabd5c2b858327225b19
+```
 
-The available references do not establish an official Egyptian Ministry English curriculum for the intended school year. This site is therefore presented as a general, original A1–B1 course, not as the Egyptian secondary-school curriculum, an exam guide, a placement test, or a CEFR certificate. Its 24 lesson sequence is an editorial course plan written for common everyday communication needs.
+يسمي الفهرس والرابط الملف «الفصل الدراسي الأول»، لكن الملف نفسه يضم الفصلين؛ غلاف الفصل الثاني في PDF 155، وفهرسه في PDF 157. لا يستنتج نطاق الملف من اسمه وحده. ترقيم PDF واحد عبر الملف، أما المطبوع فيبدأ من جديد في الفصل الثاني وقسمي الرواية. تعرض [خريطة المنهج](CURRICULUM.md) الإحالتين لكل حصة وفصل ومراجعة.
 
-## Original content
+حفظت سلسلة اكتشاف الفهرس والدليل الأصلي محليًا في `tmp/english-official-source-audit.md` و`tmp/sources/official-english-2026-2027/`. هذه ملفات بحث خاصة مستبعدة من البناء؛ لا ينشر التطبيق الكتاب أو النص المستخرج أو صور صفحاته.
 
-All situations, stories, example sentences, vocabulary explanations, listening passages, quiz questions, and writing/speaking tasks are written for Pace English. They are not copied from a textbook. Audio is generated on-device by the browser when a suitable English voice is installed. Optional speaking recordings are created only after the learner presses the recording button; the site does not upload them. Progress and written drafts are stored in local browser storage.
+## من المصدر إلى محتوى Pace
 
-Last source check: 6 December 2026. Verify the live Council of Europe pages before making a formal assessment or accreditation claim.
+تتبع الحصص موضوعات المفردات والقراءة والاستماع والتحدث والقواعد والكتابة في الوحدات الاثنتي عشرة، مع أربع مراجعات وقصة من 12 فصلًا. الشرح العربي، ونصوص القراءة والاستماع والحوارات والأمثلة والأسئلة ونماذج الكتابة، من إعداد Pace؛ ليست نصوص الوزارة أو تسجيلاتها، ولا إجابات مختلقة لتسجيلات لم تسمع. يظل الطالب محتاجًا إلى قراءة النص المقرر من مرجعه.
+
+تستند خلاصة The Count of Monte Cristo وتحليلها إلى النسخة المدرسية الموثقة وحدها، لا الرواية العامة أو الأفلام. لا تضاف أحداث لحل تكرار بين الفصول، ولا ينقل تفصيل من نسخة أخرى إلى سؤال. مصفوفات المطابقة المحلية:
+
+- `specs/official-units-1-3-matrix.md`.
+- `specs/official-units-4-6-matrix.md`.
+- `specs/official-units-7-9-matrix.md`.
+- `specs/official-units-10-12-matrix.md`.
+- `specs/official-story-matrix.md`.
+- `specs/official-reviews-matrix.md`.
+
+عند التباس سؤال أو خطأ مطبعي في المصدر، لا ينقل بوصفه قاعدة. تذكر المصفوفات و`OPEN_QUESTIONS.md` التباينات، ويستعمل التطبيق مثالًا أصليًا محدد السياق. من أمثلتها عدم وضع واصل بعد ظرف منتهٍ بـ-ly، وضبط through thick and thin، وحدود حذف ضمير الوصل، وصيغة السؤال المذيل بعد الأمر المنفي. لا تحول نسب الاحتمال التبسيطية إلى قياسات لغوية ثابتة، ولا تقدم التعميمات الثقافية أو الحكاية الخيالية كحقائق عامة.
+
+استعمل [خبر ESO عن صورة الثقب الأسود الأولى](https://www.eso.org/public/news/eso1907/) لضبط تفاصيل نموذج الخبر الأصلي في الوحدة التاسعة؛ لا يضيف ذلك موضوعًا خارج نطاق المهارة المقررة.
+
+## الصوت والتقييم
+
+يستعمل زر الاستماع صوت المتصفح المتاح لقراءة نص Pace الأصلي؛ ليس تسجيل وزارة. يختلف توفر الصوت باختلاف المتصفح والأصوات، ويتاح النص المكتوب بديلًا دائمًا. في الفحص المحلي داخل المتصفح المدمج تعذر إخراج الصوت، وعمل النص البديل ورسالة التعذر؛ لا تسجل هذه الملاحظة سماعًا ناجحًا.
+
+تعليل الاختيار ونشاط التصنيف مرتبطان بمفتاح واضح. التحويل المفتوح والكتابة والتحدث لها نماذج ومعايير ذاتية؛ لا يوجد تصحيح دلالي آلي للإنشاء أو النطق. أوراق المراجعة أصلية، وليست مواصفة رسمية لعدد أسئلة الامتحان أو زمنه أو درجاته.
+
+## المسار التأسيسي المستقل
+
+دورة `foundation.html` السابقة تضم 24 درسًا عامًا، ثمانية في كل مستوى A1 وA2 وB1. تصف أهدافها باستخدام إطار مجلس أوروبا:
+
+- [نبذة CEFR](https://www.coe.int/en/web/common-european-framework-reference-languages).
+- [السلم العام — جدول 1](https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale).
+- [شبكة التقييم الذاتي — جدول 2](https://www.coe.int/en/web/common-european-framework-reference-languages/table-2-cefr-3.3-common-reference-levels-self-assessment-grid).
+- [الواصفات والمجلد المكمل 2020](https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors).
+
+الإطار يصف الكفاءة، ولا يعتمد Pace أو يحدد ترتيب دروسه أو يمنح شهادة بواسطته. توثيق 6 ديسمبر الذي حصر الموقع في CEFR يعبر عن النسخة السابقة قبل العثور على كتاب الوزارة وتأليف المسار الثانوي؛ بقي ذلك المسار العام محفوظًا منفصلًا ولم يحول إلى منهج ثانوي بتغيير اسمه.
+
+آخر تحديث توثيقي: 9 ديسمبر 2026. دفعة 1.1.0 محلية؛ نتائج التحقق النهائية والنشر الفعلي تسجل منفصلة في `VERIFICATION.md`.

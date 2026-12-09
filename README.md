@@ -1,10 +1,10 @@
-# Pace English
+# Pace English — افهم اللغة، واستخدمها
 
-Pace English is a standalone, original English-learning site for practical communication at CEFR A1, A2, and B1. It has 24 lessons, eight at each level. The Council of Europe framework informs the course goals; this is not an Egyptian Ministry textbook, an official school syllabus, or a CEFR certification exam.
+مسار تعليمي مستقل للغة الإنجليزية للصف الثالث الثانوي المصري 2026/2027، بإرشاد وشرح عربيين وأمثلة وتطبيقات إنجليزية أصلية. يتتبع مهارات كتاب الطالب الرسمي عبر 12 وحدة و60 حصة، و12 فصلًا من الرواية المقررة، وأربع مراجعات. دورة التأسيس العامة السابقة A1–B1 باقية في `foundation.html` مع تقدمها المستقل.
 
-## Run locally
+## التشغيل المحلي
 
-Use Node.js 22 or later. The project has no runtime packages and does not need a build-time network connection.
+يحتاج المشروع إلى Node.js 22 أو أحدث، ولا يعتمد على حزم تشغيل أو CDN. من مجلد المشروع:
 
 ```powershell
 npm test
@@ -13,22 +13,36 @@ npm run build
 npm start
 ```
 
-Open <http://localhost:4177/>. To choose another port, run `node scripts/serve.mjs --port 4181`. The development server binds to loopback only. `npm run build` creates a Pages-ready static site in `dist/`.
+افتح <http://localhost:4177/>. لتغيير المنفذ استخدم `node scripts/serve.mjs --port 4181`. الخادم مرتبط بعنوان loopback فقط. تتطلب المحاكاة فتح الموقع عبر الخادم، لا فتح `index.html` مباشرة من نظام الملفات.
 
-## What a lesson includes
+## ما يتعلمه الطالب
 
-Each lesson has a practical goal, a short original reading, four useful words, a focused language point, three questions with explanations, a separate listening passage with a hidden transcript and two comprehension questions, a spoken task, and a writing task with a local draft and self-review checklist. The browser can read passages aloud. Microphone recording is optional; a recording exists only in the current page memory and is not uploaded or stored after the page closes. Written drafts and course progress stay in this browser's local storage.
+- **الوحدات:** 60 حصة فعلية، تتضمن 200 محور شرح و316 سؤالًا مفسرًا. لكل حصة أهداف ومفردات في سياق وأمثلة ونشاط تصنيف وتحدث وورشة كتابة. الحصتان الأولى والرابعة للقراءة، والثانية والثالثة للاستماع واللغة في سياق، والخامسة لورشة الكتابة.
+- **مختبر اللغة:** 12 مختبرًا و50 حالة مراجعة، تغير المثال والشرح والخط الزمني عند ملاءمته. هذه أزواج أمثلة محددة، وليست محللًا لأي جملة حرة يكتبها الطالب.
+- **الرواية:** 12 فصلًا من The Count of Monte Cristo وفق النسخة المدرسية، مع خلاصة أصلية وخريطة أحداث وتحليل دوافع ومفردات ونشاط و60 سؤالًا، ومهمة تحليلية لكل فصل.
+- **المراجعات:** أربع أوراق أصلية مستقلة عن أسئلة الحصص، فيها 48 سؤال اختيار منفرد و8 أسئلة تتطلب إجابتين من خمسة، و12 تحويلًا بنموذج وتفسير، ونصوص قراءة وورش كتابة.
+- **التأسيس:** 24 درسًا عامًا موزعًا بالتساوي بين A1 وA2 وB1، مع 72 سؤال درس و48 سؤال استماع. هذا المسار العام لا يمثل منهج الوزارة ولا يمنح شهادة CEFR.
 
-The site works without a service account, server database, tracking service, CDN, or external runtime library. Color theme, search, level filters, course notebook, keyboard navigation, reduced-motion preferences, and narrow-screen layout are built in.
+لكل حصة إحالة منفصلة إلى صفحة PDF والصفحة المطبوعة؛ يعاد ترقيم المطبوع في الفصل الدراسي الثاني وقسمي الرواية. الخريطة التفصيلية في [CURRICULUM.md](CURRICULUM.md)، وحدود المصدر في [SOURCE_NOTES.md](SOURCE_NOTES.md).
 
-## Curriculum and sources
+## استخدام الموقع
 
-See [the course map](CURRICULUM.md) and [source and scope notes](SOURCE_NOTES.md). Lessons and practice items are newly written for Pace English. The official CEFR references describe proficiency bands and communicative skills; they do not prescribe this site's lesson sequence.
+تتيح الصفحة الرئيسية البحث بالعربية أو الإنجليزية وتصفية الفصل الدراسي. تفتح الوحدة حصصها الخمس، ويمكن الانتقال مباشرة إلى درس أو فصل رواية أو مراجعة. أجب واقرأ تعليل كل بديل، ثم جرّب نشاط التصنيف ومختبر القاعدة. اضغط تسجيل الإتمام بعد مراجعتك، واستخدم «دفتري» للعودة إلى المسودات.
 
-## Checks
+الكتابة والتحدث للمراجعة الذاتية: المخطط والنموذج والمعايير تساعد الطالب على تقييم المعنى والتنظيم، ولا يدعي الموقع تصحيح الإنشاء أو النطق دلاليًا آليًا. درجات الاختيار تدريبية وليست توقعًا لدرجة الامتحان.
 
-- `npm test` runs the content, answer-key, search, privacy-boundary, and course-structure tests.
-- `npm run check` audits all lesson fields, curriculum balance, answer distribution, and required local source files.
-- `npm run build` produces the explicitly allowlisted static files for GitHub Pages.
+## الصوت والحفظ
 
-GitHub Pages deployment is configured in `.github/workflows/pages.yml`.
+صوت المتصفح اختياري للنصوص الأصلية، وليس تسجيل الوزارة. يتوافر النص المكتوب دائمًا، مع بدء وإيقاف مؤقت وإنهاء وسرعة قراءة. يعتمد إخراج الصوت على المتصفح والأصوات المتاحة؛ لذلك لا يفترض التطبيق توفره. في فحص المتصفح المدمج تعذر إخراج الصوت، وعمل البديل النصي ورسالة التعذر؛ لا يسجل ذلك سماعًا فعليًا ناجحًا.
+
+يحفظ المسار الثانوي الإتمام والمسودات والمظهر في المفتاح المحلي `pace-secondary-2027:v1`. تبقى بيانات التأسيس في `pace-english-progress-v1`؛ لا ترحّل تلقائيًا ولا تمسحها إضافة المسار الجديد. لا توجد قاعدة بيانات أو تسجيل دخول أو خدمة تتبع في التطبيق. التحدث في المسار الثانوي لا يسجل الصوت؛ يظل التسجيل الاختياري القديم في التأسيس داخل ذاكرة الصفحة ولا يرفع إلى خادم الموقع.
+
+الواجهة عربية RTL، والنص الإنجليزي LTR، مع خطوط محلية ومظهرين ودعم لوحة المفاتيح والهاتف وتقليل الحركة.
+
+## الفحوص والبناء
+
+`npm test` يفحص سلوك البيانات والحفظ والتصحيح والتحويلات وإلغاء القراءة الصوتية، إلى جانب فحوص التأسيس. `npm run check` يدقق النطاق والمفاتيح وتغطية المحاور والأصول المحلية. هذه الفحوص لا تستبدل المراجعة المعرفية أو مشاهدة المتصفح؛ النتائج الفعلية وحدودها في [VERIFICATION.md](VERIFICATION.md).
+
+يشغل البناء التدقيق قبل استبدال `dist/`، ثم ينسخ قائمة الأصول المسموح بها: مدخلي المسارين وملفي CSS والأيقونة وخريطة المنهج وملاحظات المصادر وموديولات JavaScript والخطوط المحلية ورخصتها. يضيف `.nojekyll` و`release.json` بأحجام الملفات وبصمات SHA256. يستبعد كتاب الوزارة وملفاته المستخرجة و`tmp/` والفحوص والملاحظات الخاصة.
+
+ملف `.github/workflows/pages.yml` يهيئ GitHub Pages. دفعة 1.1.0 الحالية محلية؛ وجود إعداد النشر أو رابط النسخة السابقة لا يثبت نشر هذه الدفعة أو قبول أحمد المرئي لها.
